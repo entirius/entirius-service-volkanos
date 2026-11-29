@@ -19,6 +19,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   token; admin: demand, requests, CSV export, cancel). `main/settings_example.py` shows the beat entries and the link
   templates.
 
+### Changed
+
+- The AI studio demo profile (`fixtures/common/profile_demo.json`) is brand-neutral: it describes "Example Furnishings",
+  a fictitious furniture maker, where it used to carry the story of the brand of one test dataset, so a stack with
+  any other demo shop no longer shows a foreign brand on the Enricher profile screen. Same records, sections and
+  rules; three fact ids follow the new text (`vacuum_cycles` is now `test_cycles`, `gravity_range` is
+  `load_rating`, `dock_delivery` is `delivery_time`). A database seeded earlier keeps its old profile until it is
+  seeded again.
+
 ### Upgrade
 
 - To switch the alerts on: `django_stock_alerts` in `LOCAL_APPS` after `django_matrix`, `manage.py migrate`, a worker
