@@ -6,6 +6,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [5.0.1] - 2026-11-29
+
+Platform 5.0.1, a patch. Module versions: entirius-django-matrix 5.1.2, -accounts 6.1.2, -agreements 3.2.1,
+-communicator 0.5.1, -contact-forms 4.2.1, -deliverypoints 2.2.2, -email 4.4.1, -faq 2.1.2, -leads 0.5.1, -munin 2.3.3,
+-pim 3.11.1, -pricefighter 1.1.2, -pricemanager 4.3.2, -qms 4.1.2, -siteintel 0.3.2.
+
+### Fixed
+
+- Fuzzy search (`MATRIX_FUZZY_SEARCH`) no longer answers 500 on a service without django-lookup (matrix 5.1.2):
+  matrix migration `0049` creates the PostgreSQL extension `pg_trgm`, which only lookup's migrations used to create.
+
+### Changed
+
+- The OpenAPI examples of channel identifiers read `example-store`, a neutral name (accounts, agreements,
+  communicator, contact-forms, deliverypoints, email, faq, leads, munin, pim, pricefighter, pricemanager, qms,
+  siteintel).
+
+### Upgrade
+
+- `manage.py migrate`. The database role needs the right to create the extension: `pg_trgm` is a trusted extension
+  from PostgreSQL 13, so the database owner may; a database that has it already is left as it is.
+
 ## [5.0.0] - 2026-11-29
 
 Platform 5.0.0. A major release: the lock moves matrix from 4.5.1 to 5.1.1, whose v2 `search/` answers its products in
