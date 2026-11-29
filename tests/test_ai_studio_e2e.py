@@ -394,7 +394,7 @@ class TestProductWriterWithSeo:
     def test_the_brief_and_the_serp_reach_the_prompts_as_data_never_as_instructions(self, first, toolbox):
         assert _in_data_only("Primary phrase: low gravity sofa", _calls(toolbox, "enrichment.write"))
         assert _in_data_only("Sofas", _calls(toolbox, "enrichment.seo_brief.evaluate"))
-        assert all("Orbital Foundry" in call["system"] for call in _calls(toolbox, "enrichment.write"))
+        assert all("Example Furnishings" in call["system"] for call in _calls(toolbox, "enrichment.write"))
 
     def test_a_second_product_of_the_category_reuses_the_brief(self, first, toolbox, run_tasks, operator):
         seo_calls, completions = _seo_calls(toolbox), toolbox.complete.call_count

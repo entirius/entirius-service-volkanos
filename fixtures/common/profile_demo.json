@@ -6,33 +6,33 @@
       "channel": "",
       "data": {
         "brand": {
-          "text": "## What the customer actually buys\n\nOrbital Foundry builds furniture and interior fittings for ships, orbital stations and colonies. The customer does not buy a sofa first. They buy a fitting that survives a hard dock, works in partial gravity and still looks like home after five years of recycled air.\n\nPractical rule: **a material name is never a promise.** \"Titanium frame\" describes a part. The promise is what stops happening: a chair that no longer rattles when the station spins up.\n\n## Mechanism\n\nEvery product goes through the vacuum test bench before it leaves the Foundry, and the test result ships with it. The customer buys a measured result, not a declaration of quality. Say the mechanism early, not in the small print.\n\n## Differentiators\n\nEvery sales text stands on at least one of them. A text that stands on none describes the furniture trade, not us.\n\n1. **Tested, not claimed.** Each piece is vacuum-tested and certified for artificial gravity; the test card travels with the order.\n2. **Built to be repaired on board.** Standard fasteners, spare parts listed per product, no glued joints in load-bearing parts.\n3. **Designed for small cabins.** Every collection has a fold, stack or wall-mount variant for crew quarters.\n\n## AI\n\nWe use automation to write first drafts of catalogue texts. It is a way of working, not a product. We never sell \"AI furniture\".\n",
+          "text": "## What the customer actually buys\n\nExample Furnishings is a fictitious furniture maker used for demo data. It builds furniture for small flats. The customer does not buy a sofa first. They buy a piece that fits through the door, survives years of daily use and can be repaired when something wears out.\n\nPractical rule: **a material name is never a promise.** \"Oak frame\" describes a part. The promise is what stops happening: a chair that no longer wobbles after a year.\n\n## Mechanism\n\nEvery product line goes through the load test bench before it is released, and the test result ships with it. The customer buys a measured result, not a declaration of quality. Say the mechanism early, not in the small print.\n\n## Differentiators\n\nEvery sales text stands on at least one of them. A text that stands on none describes the furniture trade, not us.\n\n1. **Tested, not claimed.** Each product line is load-tested and the test card travels with the order.\n2. **Built to be repaired.** Standard fasteners, spare parts listed per product, no glued joints in load-bearing parts.\n3. **Designed for small rooms.** Every collection has a fold, stack or wall-mount variant.\n\n## AI\n\nWe use automation to write first drafts of catalogue texts. It is a way of working, not a product. We never sell \"AI furniture\".\n",
           "differentiators": [
-            "Tested, not claimed: every piece is vacuum-tested and the test card ships with the order.",
-            "Built to be repaired on board: standard fasteners and a spare parts list per product.",
-            "Designed for small cabins: every collection has a fold, stack or wall-mount variant."
+            "Tested, not claimed: every product line is load-tested and the test card ships with the order.",
+            "Built to be repaired: standard fasteners and a spare parts list per product.",
+            "Designed for small rooms: every collection has a fold, stack or wall-mount variant."
           ],
           "never_say": [
             "Indestructible",
-            "Space-age luxury",
+            "Luxury for everyone",
             "AI-designed furniture",
-            "The best furniture in the galaxy"
+            "The best furniture in the world"
           ]
         },
         "persona": {
-          "text": "Readers are practical people furnishing a place where every cubic metre is paid for. They have been burned by furniture that looked good in a render and came apart in the first gravity cycle. They believe specifications more than adjectives and expect to be told when a product is the wrong choice.\n",
+          "text": "Readers are practical people furnishing a place where every square metre is paid for. They have been burned by furniture that looked good in a render and came apart in the first year. They believe specifications more than adjectives and expect to be told when a product is the wrong choice.\n",
           "personas": [
             {
-              "name": "Station quartermaster",
-              "text": "Buys for a whole deck at once. Cares about lead time, spare parts and how many pieces fit in one cargo pod. Reads the specification table before the description."
+              "name": "Office manager",
+              "text": "Buys for a whole floor at once. Cares about lead time, spare parts and how many pieces fit in one delivery. Reads the specification table before the description."
             },
             {
-              "name": "Long-haul crew member",
-              "text": "Furnishes one cabin for a two-year contract. Cares about comfort in low gravity, noise and whether the piece folds away. Skims; decides on the first two sentences."
+              "name": "First-time renter",
+              "text": "Furnishes one flat on a tight budget. Cares about comfort, noise and whether the piece folds away. Skims; decides on the first two sentences."
             },
             {
-              "name": "Colony homesteader",
-              "text": "Furnishes a first permanent home. Cares about durability and repair on site, distrusts anything that needs a service technician."
+              "name": "Home renovator",
+              "text": "Furnishes a first permanent home. Cares about durability and repair at home, distrusts anything that needs a service technician."
             }
           ]
         },
@@ -40,23 +40,23 @@
           {
             "id": "founded",
             "label": "Founded",
-            "value": "2131",
-            "source": "Company register, Emporium station charter",
+            "value": "2000",
+            "source": "Company register, demo entry",
             "verified_at": "2026-10-01",
-            "note": "Use the year, never 'over a century'."
+            "note": "Use the year, never 'over two decades'."
           },
           {
-            "id": "vacuum_cycles",
-            "label": "Vacuum test cycles per product",
+            "id": "test_cycles",
+            "label": "Load test cycles per product line",
             "value": "500",
             "source": "Quality handbook QH-3, section 2",
             "verified_at": "2026-10-01",
             "note": "Per product line, not per individual piece."
           },
           {
-            "id": "gravity_range",
-            "label": "Certified gravity range",
-            "value": "0.3 g to 1.2 g",
+            "id": "load_rating",
+            "label": "Rated load per seat",
+            "value": "150 kg",
             "source": "Certification sheet CS-12",
             "verified_at": "2026-10-01",
             "note": ""
@@ -86,8 +86,8 @@
             "note": ""
           },
           {
-            "id": "dock_delivery",
-            "label": "Delivery to a station dock",
+            "id": "delivery_time",
+            "label": "Delivery to a customer address",
             "value": "14 days",
             "source": "",
             "verified_at": "",
@@ -103,7 +103,7 @@
           }
         ],
         "tone": {
-          "text": "Three rules, each with a test. Not nine adjectives: an adjective has no pass criterion.\n\n## Rule 1: practitioner to practitioner\n\nWrite like someone who has fitted a cabin, to someone who is fitting one.\n\nTest: read it aloud. A sentence you would not say to a customer at the dock gets rewritten until you would.\n\n- DO: \"The Docking Bay Chair locks to the floor rail in two clicks, so it stays put during a hard burn.\"\n- DON'T: \"Our extensive experience allows us to deliver exceptional seating solutions.\"\n\n## Rule 2: a specific instead of an adjective\n\nTest: swap our name for a competitor's. If the sentence is still true, cut it.\n\n- DO: \"The frame is tested for 500 vacuum cycles.\"\n- DON'T: \"Premium quality and outstanding durability.\"\n\n## Rule 3: warm in voice, firm in promise\n\nSpeak directly, use \"you\". What we promise is hard: measurements, test results, warranty terms.\n\nActive voice, first person plural: we test, we ship, we repair. Not \"is tested by\".\n\n## Zero is a valid result\n\nNo good FAQ question? Zero questions is correct. No number in the facts registry? The sentence goes without a number or not at all. Filler looks useful and is not.\n",
+          "text": "Three rules, each with a test. Not nine adjectives: an adjective has no pass criterion.\n\n## Rule 1: practitioner to practitioner\n\nWrite like someone who has furnished a room, to someone who is furnishing one.\n\nTest: read it aloud. A sentence you would not say to a customer in the showroom gets rewritten until you would.\n\n- DO: \"The Compact Chair locks to the floor rail in two clicks, so it stays put when you push back.\"\n- DON'T: \"Our extensive experience allows us to deliver exceptional seating solutions.\"\n\n## Rule 2: a specific instead of an adjective\n\nTest: swap our name for a competitor's. If the sentence is still true, cut it.\n\n- DO: \"The frame is tested for 500 load cycles.\"\n- DON'T: \"Premium quality and outstanding durability.\"\n\n## Rule 3: warm in voice, firm in promise\n\nSpeak directly, use \"you\". What we promise is hard: measurements, test results, warranty terms.\n\nActive voice, first person plural: we test, we ship, we repair. Not \"is tested by\".\n\n## Zero is a valid result\n\nNo good FAQ question? Zero questions is correct. No number in the facts registry? The sentence goes without a number or not at all. Filler looks useful and is not.\n",
           "ai_patterns": [
             "Contrast for show: \"it's not X, it's Y\" and its relatives.",
             "Forced triplets: three adjectives or three clauses only because three sounds good.",
@@ -115,74 +115,74 @@
           ]
         },
         "language": {
-          "text": "## Names\n\n- **Orbital Foundry**: two words, both capitalised, never shortened to \"OF\" in customer texts.\n- Collection names are proper names: \"Orion Collection\", \"Nebula Heritage\". Never translated.\n\n## Dashes\n\n| Mark | When |\n|---|---|\n| Hyphen `-` without spaces | joining words: `low-gravity cabin` |\n| Dash `-` with spaces | an aside |\n| Long dash `—` | never |\n| En dash `–` | numeric ranges only: `0.3–1.2 g` |\n\n## Banned phrases\n\n| Phrase | Instead |\n|---|---|\n| state-of-the-art | name the part or the test |\n| game-changing | say what changes |\n| one-stop solution | list what is included |\n| world-class | give a number from the facts registry |\n| revolutionise your cabin | say what will be different |\n\n## Capitals\n\nHeadings in sentence case. Not Every Word Capitalised.\n",
+          "text": "## Names\n\n- **Example Furnishings**: two words, both capitalised, never shortened in customer texts.\n- Collection names are proper names: \"Oak Series\", \"Studio Line\". Never translated.\n\n## Dashes\n\n| Mark | When |\n|---|---|\n| Hyphen `-` without spaces | joining words: `small-room sofa` |\n| Dash `-` with spaces | an aside |\n| Long dash `—` | never |\n| En dash `–` | numeric ranges only: `120–150 kg` |\n\n## Banned phrases\n\n| Phrase | Instead |\n|---|---|\n| state-of-the-art | name the part or the test |\n| game-changing | say what changes |\n| one-stop solution | list what is included |\n| world-class | give a number from the facts registry |\n| revolutionise your room | say what will be different |\n\n## Capitals\n\nHeadings in sentence case. Not Every Word Capitalised.\n",
           "spellings": [
             {
-              "wrong": "OrbitalFoundry",
-              "right": "Orbital Foundry"
+              "wrong": "ExampleFurnishings",
+              "right": "Example Furnishings"
             },
             {
-              "wrong": "Orbital-Foundry",
-              "right": "Orbital Foundry"
+              "wrong": "Example-Furnishings",
+              "right": "Example Furnishings"
             },
             {
-              "wrong": "zero-g",
-              "right": "zero gravity"
+              "wrong": "flat-pack",
+              "right": "flat pack"
             },
             {
-              "wrong": "space-ship",
-              "right": "spaceship"
+              "wrong": "book-case",
+              "right": "bookcase"
             }
           ],
           "glossary": [
             {
-              "term": "vacuum-tested",
+              "term": "load-tested",
               "translations": {
-                "pl": "testowany w próżni",
-                "de": "vakuumgeprüft",
-                "es": "probado al vacío"
+                "pl": "testowany obciążeniowo",
+                "de": "belastungsgeprüft",
+                "es": "probado bajo carga"
               }
             },
             {
-              "term": "artificial gravity",
+              "term": "flat pack",
               "translations": {
-                "pl": "sztuczna grawitacja",
-                "de": "künstliche Schwerkraft",
-                "es": "gravedad artificial"
+                "pl": "płaska paczka",
+                "de": "Flachpaket",
+                "es": "paquete plano"
               }
             },
             {
-              "term": "crew quarters",
+              "term": "small room",
               "translations": {
-                "pl": "kwatery załogi",
-                "de": "Mannschaftsquartiere",
-                "es": "camarotes de la tripulación"
+                "pl": "małe pomieszczenie",
+                "de": "kleiner Raum",
+                "es": "habitación pequeña"
               }
             },
             {
-              "term": "cargo pod",
+              "term": "spare part",
               "translations": {
-                "pl": "kontener ładunkowy",
-                "de": "Frachtkapsel",
-                "es": "cápsula de carga"
+                "pl": "część zamienna",
+                "de": "Ersatzteil",
+                "es": "pieza de repuesto"
               }
             }
           ]
         },
         "headlines": {
-          "text": "A headline names the reader's situation or shows the mechanism. It never praises us.\n\n- DO: \"A desk that stays put when the station spins up\"\n- DON'T: \"Discover our amazing new desk\"\n\nA call to action is a verb and an object: \"Check dimensions\", \"Order spare parts\". One primary call per page.\n"
+          "text": "A headline names the reader's situation or shows the mechanism. It never praises us.\n\n- DO: \"A desk that stays put when you lean on it\"\n- DON'T: \"Discover our amazing new desk\"\n\nA call to action is a verb and an object: \"Check dimensions\", \"Order spare parts\". One primary call per page.\n"
         },
         "proof": {
-          "text": "Proof is a number from the facts registry, a test result or a named collection. Read this before deciding to put a proof in a text, not after.\n\n- A number goes in only if it is in the facts registry and verified.\n- Numbers from others (industry reports) go in only with the source named in the same sentence.\n- No invented customer quotes, no invented reviews, no \"thousands of happy crews\".\n"
+          "text": "Proof is a number from the facts registry, a test result or a named collection. Read this before deciding to put a proof in a text, not after.\n\n- A number goes in only if it is in the facts registry and verified.\n- Numbers from others (industry reports) go in only with the source named in the same sentence.\n- No invented customer quotes, no invented reviews, no \"thousands of happy customers\".\n"
         },
         "seo": {
           "text": "Intent first, volume second: pick the phrase whose results page shows texts of the same type as ours.\n\n- Exactly one H1; sections as H2, subsections as H3, no skipped levels.\n- Each main section answers its question in the first 40-60 words.\n- Primary phrase in the H1 and the lead; each secondary phrase in at least one heading or the first sentence of its section, never stuffed.\n- Meta title 40-60 characters, primary phrase near the start, not a copy of the H1. Meta description 140-160 characters, with a concrete benefit.\n- Image alt text describes what the image shows, in natural language.\n"
         },
         "checklists": {
-          "text": "Only checkable items. An item you cannot verify in a few seconds is a wish, not a check.\n\n## Every text\n\n- [ ] No long dash. Check with search, not by eye.\n- [ ] \"Orbital Foundry\" spelled as two capitalised words.\n- [ ] Every number comes from the facts registry.\n- [ ] No phrase from the banned list.\n- [ ] No \"it's not X, it's Y\" construction.\n- [ ] Sentences vary in length.\n- [ ] Swap test: no sentence about us stays true with a competitor's name.\n\n## Product description\n\n- [ ] Opens with the main benefit in one sentence.\n- [ ] Every specification comes from the product data.\n- [ ] Says when the product is the wrong choice, if the data supports it.\n\n## Article\n\n- [ ] Each section answers its question in the first 40-60 words.\n- [ ] Every factual sentence has a source in the brief, the answers or the facts registry.\n- [ ] FAQ has 0-6 questions; zero is fine.\n"
+          "text": "Only checkable items. An item you cannot verify in a few seconds is a wish, not a check.\n\n## Every text\n\n- [ ] No long dash. Check with search, not by eye.\n- [ ] \"Example Furnishings\" spelled as two capitalised words.\n- [ ] Every number comes from the facts registry.\n- [ ] No phrase from the banned list.\n- [ ] No \"it's not X, it's Y\" construction.\n- [ ] Sentences vary in length.\n- [ ] Swap test: no sentence about us stays true with a competitor's name.\n\n## Product description\n\n- [ ] Opens with the main benefit in one sentence.\n- [ ] Every specification comes from the product data.\n- [ ] Says when the product is the wrong choice, if the data supports it.\n\n## Article\n\n- [ ] Each section answers its question in the first 40-60 words.\n- [ ] Every factual sentence has a source in the brief, the answers or the facts registry.\n- [ ] FAQ has 0-6 questions; zero is fine.\n"
         },
         "always_rules": [
-          "Write \"Orbital Foundry\" as two capitalised words; never shorten it in customer texts.",
+          "Write \"Example Furnishings\" as two capitalised words; never shorten it in customer texts.",
           "Never use the long dash; use a short dash with spaces or a comma.",
           "No number that is not in the facts registry. Do not estimate, round or copy from old texts.",
           "Use only facts with a verified_at date; a fact without one is not for publication.",
@@ -205,7 +205,7 @@
             "flags": "i",
             "message": "Contrast for show (\"it's not X, it's Y\").",
             "do": "The chair locks to the floor rail.",
-            "dont": "It's not just a chair, it's a command post.",
+            "dont": "It's not just a chair, it's a command centre.",
             "active": true
           },
           {
@@ -213,8 +213,8 @@
             "pattern": "\\b(?:in today'?s (?:fast-paced )?world|in an era of|more and more)\\b",
             "flags": "i",
             "message": "Warm-up opener; start with the thing itself.",
-            "do": "Cabins on long-haul freighters are small.",
-            "dont": "In today's fast-paced world, cabins are getting smaller.",
+            "do": "Rooms in new flats are small.",
+            "dont": "In today's fast-paced world, rooms are getting smaller.",
             "active": true
           },
           {
@@ -222,7 +222,7 @@
             "pattern": "\\b(?:in this article|let'?s dive in|without further ado)\\b",
             "flags": "i",
             "message": "Process narration; the reader came for the answer.",
-            "do": "Low gravity changes how a sofa wears.",
+            "do": "Small rooms change how a sofa is used.",
             "dont": "In this article we will look at sofas.",
             "active": true
           },
@@ -231,7 +231,7 @@
             "pattern": "\\b(?:state-of-the-art|game-?changing|one-stop|world-class|revolutioni[sz]e)\\b",
             "flags": "i",
             "message": "Banned phrase; name the specific instead.",
-            "do": "Frame tested for 500 vacuum cycles.",
+            "do": "Frame tested for 500 load cycles.",
             "dont": "A world-class, state-of-the-art frame.",
             "active": true
           },
@@ -308,33 +308,33 @@
       "version": 1,
       "data": {
         "brand": {
-          "text": "## What the customer actually buys\n\nOrbital Foundry builds furniture and interior fittings for ships, orbital stations and colonies. The customer does not buy a sofa first. They buy a fitting that survives a hard dock, works in partial gravity and still looks like home after five years of recycled air.\n\nPractical rule: **a material name is never a promise.** \"Titanium frame\" describes a part. The promise is what stops happening: a chair that no longer rattles when the station spins up.\n\n## Mechanism\n\nEvery product goes through the vacuum test bench before it leaves the Foundry, and the test result ships with it. The customer buys a measured result, not a declaration of quality. Say the mechanism early, not in the small print.\n\n## Differentiators\n\nEvery sales text stands on at least one of them. A text that stands on none describes the furniture trade, not us.\n\n1. **Tested, not claimed.** Each piece is vacuum-tested and certified for artificial gravity; the test card travels with the order.\n2. **Built to be repaired on board.** Standard fasteners, spare parts listed per product, no glued joints in load-bearing parts.\n3. **Designed for small cabins.** Every collection has a fold, stack or wall-mount variant for crew quarters.\n\n## AI\n\nWe use automation to write first drafts of catalogue texts. It is a way of working, not a product. We never sell \"AI furniture\".\n",
+          "text": "## What the customer actually buys\n\nExample Furnishings is a fictitious furniture maker used for demo data. It builds furniture for small flats. The customer does not buy a sofa first. They buy a piece that fits through the door, survives years of daily use and can be repaired when something wears out.\n\nPractical rule: **a material name is never a promise.** \"Oak frame\" describes a part. The promise is what stops happening: a chair that no longer wobbles after a year.\n\n## Mechanism\n\nEvery product line goes through the load test bench before it is released, and the test result ships with it. The customer buys a measured result, not a declaration of quality. Say the mechanism early, not in the small print.\n\n## Differentiators\n\nEvery sales text stands on at least one of them. A text that stands on none describes the furniture trade, not us.\n\n1. **Tested, not claimed.** Each product line is load-tested and the test card travels with the order.\n2. **Built to be repaired.** Standard fasteners, spare parts listed per product, no glued joints in load-bearing parts.\n3. **Designed for small rooms.** Every collection has a fold, stack or wall-mount variant.\n\n## AI\n\nWe use automation to write first drafts of catalogue texts. It is a way of working, not a product. We never sell \"AI furniture\".\n",
           "differentiators": [
-            "Tested, not claimed: every piece is vacuum-tested and the test card ships with the order.",
-            "Built to be repaired on board: standard fasteners and a spare parts list per product.",
-            "Designed for small cabins: every collection has a fold, stack or wall-mount variant."
+            "Tested, not claimed: every product line is load-tested and the test card ships with the order.",
+            "Built to be repaired: standard fasteners and a spare parts list per product.",
+            "Designed for small rooms: every collection has a fold, stack or wall-mount variant."
           ],
           "never_say": [
             "Indestructible",
-            "Space-age luxury",
+            "Luxury for everyone",
             "AI-designed furniture",
-            "The best furniture in the galaxy"
+            "The best furniture in the world"
           ]
         },
         "persona": {
-          "text": "Readers are practical people furnishing a place where every cubic metre is paid for. They have been burned by furniture that looked good in a render and came apart in the first gravity cycle. They believe specifications more than adjectives and expect to be told when a product is the wrong choice.\n",
+          "text": "Readers are practical people furnishing a place where every square metre is paid for. They have been burned by furniture that looked good in a render and came apart in the first year. They believe specifications more than adjectives and expect to be told when a product is the wrong choice.\n",
           "personas": [
             {
-              "name": "Station quartermaster",
-              "text": "Buys for a whole deck at once. Cares about lead time, spare parts and how many pieces fit in one cargo pod. Reads the specification table before the description."
+              "name": "Office manager",
+              "text": "Buys for a whole floor at once. Cares about lead time, spare parts and how many pieces fit in one delivery. Reads the specification table before the description."
             },
             {
-              "name": "Long-haul crew member",
-              "text": "Furnishes one cabin for a two-year contract. Cares about comfort in low gravity, noise and whether the piece folds away. Skims; decides on the first two sentences."
+              "name": "First-time renter",
+              "text": "Furnishes one flat on a tight budget. Cares about comfort, noise and whether the piece folds away. Skims; decides on the first two sentences."
             },
             {
-              "name": "Colony homesteader",
-              "text": "Furnishes a first permanent home. Cares about durability and repair on site, distrusts anything that needs a service technician."
+              "name": "Home renovator",
+              "text": "Furnishes a first permanent home. Cares about durability and repair at home, distrusts anything that needs a service technician."
             }
           ]
         },
@@ -342,23 +342,23 @@
           {
             "id": "founded",
             "label": "Founded",
-            "value": "2131",
-            "source": "Company register, Emporium station charter",
+            "value": "2000",
+            "source": "Company register, demo entry",
             "verified_at": "2026-10-01",
-            "note": "Use the year, never 'over a century'."
+            "note": "Use the year, never 'over two decades'."
           },
           {
-            "id": "vacuum_cycles",
-            "label": "Vacuum test cycles per product",
+            "id": "test_cycles",
+            "label": "Load test cycles per product line",
             "value": "500",
             "source": "Quality handbook QH-3, section 2",
             "verified_at": "2026-10-01",
             "note": "Per product line, not per individual piece."
           },
           {
-            "id": "gravity_range",
-            "label": "Certified gravity range",
-            "value": "0.3 g to 1.2 g",
+            "id": "load_rating",
+            "label": "Rated load per seat",
+            "value": "150 kg",
             "source": "Certification sheet CS-12",
             "verified_at": "2026-10-01",
             "note": ""
@@ -388,8 +388,8 @@
             "note": ""
           },
           {
-            "id": "dock_delivery",
-            "label": "Delivery to a station dock",
+            "id": "delivery_time",
+            "label": "Delivery to a customer address",
             "value": "14 days",
             "source": "",
             "verified_at": "",
@@ -405,7 +405,7 @@
           }
         ],
         "tone": {
-          "text": "Three rules, each with a test. Not nine adjectives: an adjective has no pass criterion.\n\n## Rule 1: practitioner to practitioner\n\nWrite like someone who has fitted a cabin, to someone who is fitting one.\n\nTest: read it aloud. A sentence you would not say to a customer at the dock gets rewritten until you would.\n\n- DO: \"The Docking Bay Chair locks to the floor rail in two clicks, so it stays put during a hard burn.\"\n- DON'T: \"Our extensive experience allows us to deliver exceptional seating solutions.\"\n\n## Rule 2: a specific instead of an adjective\n\nTest: swap our name for a competitor's. If the sentence is still true, cut it.\n\n- DO: \"The frame is tested for 500 vacuum cycles.\"\n- DON'T: \"Premium quality and outstanding durability.\"\n\n## Rule 3: warm in voice, firm in promise\n\nSpeak directly, use \"you\". What we promise is hard: measurements, test results, warranty terms.\n\nActive voice, first person plural: we test, we ship, we repair. Not \"is tested by\".\n\n## Zero is a valid result\n\nNo good FAQ question? Zero questions is correct. No number in the facts registry? The sentence goes without a number or not at all. Filler looks useful and is not.\n",
+          "text": "Three rules, each with a test. Not nine adjectives: an adjective has no pass criterion.\n\n## Rule 1: practitioner to practitioner\n\nWrite like someone who has furnished a room, to someone who is furnishing one.\n\nTest: read it aloud. A sentence you would not say to a customer in the showroom gets rewritten until you would.\n\n- DO: \"The Compact Chair locks to the floor rail in two clicks, so it stays put when you push back.\"\n- DON'T: \"Our extensive experience allows us to deliver exceptional seating solutions.\"\n\n## Rule 2: a specific instead of an adjective\n\nTest: swap our name for a competitor's. If the sentence is still true, cut it.\n\n- DO: \"The frame is tested for 500 load cycles.\"\n- DON'T: \"Premium quality and outstanding durability.\"\n\n## Rule 3: warm in voice, firm in promise\n\nSpeak directly, use \"you\". What we promise is hard: measurements, test results, warranty terms.\n\nActive voice, first person plural: we test, we ship, we repair. Not \"is tested by\".\n\n## Zero is a valid result\n\nNo good FAQ question? Zero questions is correct. No number in the facts registry? The sentence goes without a number or not at all. Filler looks useful and is not.\n",
           "ai_patterns": [
             "Contrast for show: \"it's not X, it's Y\" and its relatives.",
             "Forced triplets: three adjectives or three clauses only because three sounds good.",
@@ -417,74 +417,74 @@
           ]
         },
         "language": {
-          "text": "## Names\n\n- **Orbital Foundry**: two words, both capitalised, never shortened to \"OF\" in customer texts.\n- Collection names are proper names: \"Orion Collection\", \"Nebula Heritage\". Never translated.\n\n## Dashes\n\n| Mark | When |\n|---|---|\n| Hyphen `-` without spaces | joining words: `low-gravity cabin` |\n| Dash `-` with spaces | an aside |\n| Long dash `—` | never |\n| En dash `–` | numeric ranges only: `0.3–1.2 g` |\n\n## Banned phrases\n\n| Phrase | Instead |\n|---|---|\n| state-of-the-art | name the part or the test |\n| game-changing | say what changes |\n| one-stop solution | list what is included |\n| world-class | give a number from the facts registry |\n| revolutionise your cabin | say what will be different |\n\n## Capitals\n\nHeadings in sentence case. Not Every Word Capitalised.\n",
+          "text": "## Names\n\n- **Example Furnishings**: two words, both capitalised, never shortened in customer texts.\n- Collection names are proper names: \"Oak Series\", \"Studio Line\". Never translated.\n\n## Dashes\n\n| Mark | When |\n|---|---|\n| Hyphen `-` without spaces | joining words: `small-room sofa` |\n| Dash `-` with spaces | an aside |\n| Long dash `—` | never |\n| En dash `–` | numeric ranges only: `120–150 kg` |\n\n## Banned phrases\n\n| Phrase | Instead |\n|---|---|\n| state-of-the-art | name the part or the test |\n| game-changing | say what changes |\n| one-stop solution | list what is included |\n| world-class | give a number from the facts registry |\n| revolutionise your room | say what will be different |\n\n## Capitals\n\nHeadings in sentence case. Not Every Word Capitalised.\n",
           "spellings": [
             {
-              "wrong": "OrbitalFoundry",
-              "right": "Orbital Foundry"
+              "wrong": "ExampleFurnishings",
+              "right": "Example Furnishings"
             },
             {
-              "wrong": "Orbital-Foundry",
-              "right": "Orbital Foundry"
+              "wrong": "Example-Furnishings",
+              "right": "Example Furnishings"
             },
             {
-              "wrong": "zero-g",
-              "right": "zero gravity"
+              "wrong": "flat-pack",
+              "right": "flat pack"
             },
             {
-              "wrong": "space-ship",
-              "right": "spaceship"
+              "wrong": "book-case",
+              "right": "bookcase"
             }
           ],
           "glossary": [
             {
-              "term": "vacuum-tested",
+              "term": "load-tested",
               "translations": {
-                "pl": "testowany w próżni",
-                "de": "vakuumgeprüft",
-                "es": "probado al vacío"
+                "pl": "testowany obciążeniowo",
+                "de": "belastungsgeprüft",
+                "es": "probado bajo carga"
               }
             },
             {
-              "term": "artificial gravity",
+              "term": "flat pack",
               "translations": {
-                "pl": "sztuczna grawitacja",
-                "de": "künstliche Schwerkraft",
-                "es": "gravedad artificial"
+                "pl": "płaska paczka",
+                "de": "Flachpaket",
+                "es": "paquete plano"
               }
             },
             {
-              "term": "crew quarters",
+              "term": "small room",
               "translations": {
-                "pl": "kwatery załogi",
-                "de": "Mannschaftsquartiere",
-                "es": "camarotes de la tripulación"
+                "pl": "małe pomieszczenie",
+                "de": "kleiner Raum",
+                "es": "habitación pequeña"
               }
             },
             {
-              "term": "cargo pod",
+              "term": "spare part",
               "translations": {
-                "pl": "kontener ładunkowy",
-                "de": "Frachtkapsel",
-                "es": "cápsula de carga"
+                "pl": "część zamienna",
+                "de": "Ersatzteil",
+                "es": "pieza de repuesto"
               }
             }
           ]
         },
         "headlines": {
-          "text": "A headline names the reader's situation or shows the mechanism. It never praises us.\n\n- DO: \"A desk that stays put when the station spins up\"\n- DON'T: \"Discover our amazing new desk\"\n\nA call to action is a verb and an object: \"Check dimensions\", \"Order spare parts\". One primary call per page.\n"
+          "text": "A headline names the reader's situation or shows the mechanism. It never praises us.\n\n- DO: \"A desk that stays put when you lean on it\"\n- DON'T: \"Discover our amazing new desk\"\n\nA call to action is a verb and an object: \"Check dimensions\", \"Order spare parts\". One primary call per page.\n"
         },
         "proof": {
-          "text": "Proof is a number from the facts registry, a test result or a named collection. Read this before deciding to put a proof in a text, not after.\n\n- A number goes in only if it is in the facts registry and verified.\n- Numbers from others (industry reports) go in only with the source named in the same sentence.\n- No invented customer quotes, no invented reviews, no \"thousands of happy crews\".\n"
+          "text": "Proof is a number from the facts registry, a test result or a named collection. Read this before deciding to put a proof in a text, not after.\n\n- A number goes in only if it is in the facts registry and verified.\n- Numbers from others (industry reports) go in only with the source named in the same sentence.\n- No invented customer quotes, no invented reviews, no \"thousands of happy customers\".\n"
         },
         "seo": {
           "text": "Intent first, volume second: pick the phrase whose results page shows texts of the same type as ours.\n\n- Exactly one H1; sections as H2, subsections as H3, no skipped levels.\n- Each main section answers its question in the first 40-60 words.\n- Primary phrase in the H1 and the lead; each secondary phrase in at least one heading or the first sentence of its section, never stuffed.\n- Meta title 40-60 characters, primary phrase near the start, not a copy of the H1. Meta description 140-160 characters, with a concrete benefit.\n- Image alt text describes what the image shows, in natural language.\n"
         },
         "checklists": {
-          "text": "Only checkable items. An item you cannot verify in a few seconds is a wish, not a check.\n\n## Every text\n\n- [ ] No long dash. Check with search, not by eye.\n- [ ] \"Orbital Foundry\" spelled as two capitalised words.\n- [ ] Every number comes from the facts registry.\n- [ ] No phrase from the banned list.\n- [ ] No \"it's not X, it's Y\" construction.\n- [ ] Sentences vary in length.\n- [ ] Swap test: no sentence about us stays true with a competitor's name.\n\n## Product description\n\n- [ ] Opens with the main benefit in one sentence.\n- [ ] Every specification comes from the product data.\n- [ ] Says when the product is the wrong choice, if the data supports it.\n\n## Article\n\n- [ ] Each section answers its question in the first 40-60 words.\n- [ ] Every factual sentence has a source in the brief, the answers or the facts registry.\n- [ ] FAQ has 0-6 questions; zero is fine.\n"
+          "text": "Only checkable items. An item you cannot verify in a few seconds is a wish, not a check.\n\n## Every text\n\n- [ ] No long dash. Check with search, not by eye.\n- [ ] \"Example Furnishings\" spelled as two capitalised words.\n- [ ] Every number comes from the facts registry.\n- [ ] No phrase from the banned list.\n- [ ] No \"it's not X, it's Y\" construction.\n- [ ] Sentences vary in length.\n- [ ] Swap test: no sentence about us stays true with a competitor's name.\n\n## Product description\n\n- [ ] Opens with the main benefit in one sentence.\n- [ ] Every specification comes from the product data.\n- [ ] Says when the product is the wrong choice, if the data supports it.\n\n## Article\n\n- [ ] Each section answers its question in the first 40-60 words.\n- [ ] Every factual sentence has a source in the brief, the answers or the facts registry.\n- [ ] FAQ has 0-6 questions; zero is fine.\n"
         },
         "always_rules": [
-          "Write \"Orbital Foundry\" as two capitalised words; never shorten it in customer texts.",
+          "Write \"Example Furnishings\" as two capitalised words; never shorten it in customer texts.",
           "Never use the long dash; use a short dash with spaces or a comma.",
           "No number that is not in the facts registry. Do not estimate, round or copy from old texts.",
           "Use only facts with a verified_at date; a fact without one is not for publication.",
@@ -507,7 +507,7 @@
             "flags": "i",
             "message": "Contrast for show (\"it's not X, it's Y\").",
             "do": "The chair locks to the floor rail.",
-            "dont": "It's not just a chair, it's a command post.",
+            "dont": "It's not just a chair, it's a command centre.",
             "active": true
           },
           {
@@ -515,8 +515,8 @@
             "pattern": "\\b(?:in today'?s (?:fast-paced )?world|in an era of|more and more)\\b",
             "flags": "i",
             "message": "Warm-up opener; start with the thing itself.",
-            "do": "Cabins on long-haul freighters are small.",
-            "dont": "In today's fast-paced world, cabins are getting smaller.",
+            "do": "Rooms in new flats are small.",
+            "dont": "In today's fast-paced world, rooms are getting smaller.",
             "active": true
           },
           {
@@ -524,7 +524,7 @@
             "pattern": "\\b(?:in this article|let'?s dive in|without further ado)\\b",
             "flags": "i",
             "message": "Process narration; the reader came for the answer.",
-            "do": "Low gravity changes how a sofa wears.",
+            "do": "Small rooms change how a sofa is used.",
             "dont": "In this article we will look at sofas.",
             "active": true
           },
@@ -533,7 +533,7 @@
             "pattern": "\\b(?:state-of-the-art|game-?changing|one-stop|world-class|revolutioni[sz]e)\\b",
             "flags": "i",
             "message": "Banned phrase; name the specific instead.",
-            "do": "Frame tested for 500 vacuum cycles.",
+            "do": "Frame tested for 500 load cycles.",
             "dont": "A world-class, state-of-the-art frame.",
             "active": true
           },
