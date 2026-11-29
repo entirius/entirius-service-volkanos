@@ -6,6 +6,79 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [5.0.0] - 2026-11-29
+
+Platform 5.0.0. A major release: the lock moves matrix from 4.5.1 to 5.1.1, whose v2 `search/` answers its products in
+the shape of `products/` results (a storefront from `entirius-pwa-storefront` commit `807a264` on reads it). Read
+"Upgrade" before deploying.
+
+### Added
+
+- Tasks (`entirius-django-todo` 0.1.0, new module in the registry, domain `leads`, queue `todo_default`): tasks with a
+  due date about any object, a today list and a due reminder in the bell. Routes under `api/todo/v2/`.
+- Back-in-stock alerts (`entirius-django-stock-alerts` 0.1.0, new module in the registry, domain `orders`): a shopper
+  asks for one e-mail when a sold-out variant can be bought again; the module sends a signup e-mail, checks the
+  saleable quantity of the waited-for variants every 5 minutes, sends the alerts in waves (oldest request first), and
+  records the consent and its withdrawal in agreements. Routes under `api/stock-alerts/v2/` (storefront: save, cancel
+  by token; admin: demand, requests, CSV export, cancel). `main/settings_example.py` shows the beat entries and the
+  link templates.
+- Sales CRM: leads 0.5.0 and communicator 0.5.0 (mailboxes per owner, do-not-contact scope, one-click unsubscribe,
+  address verification, bulk approval, referral requests). The leads and communicator registry entries list their
+  settings. The admin CMS shows the CRM screens from these versions on.
+- Checkout 10.2.0: the v2 cart carries a language (`language_code`), decided by the checkout channel's `languages`;
+  method names, cart messages, the order and its e-mails follow it. Order confirmation and cancellation e-mails on
+  the shared layout of email 4.4.0. A test payment provider `test_gateway`, available only with
+  `CHECKOUT_TEST_GATEWAY = True` and `ENVIRONMENT` one of `development`, `local`, `test`.
+
+### Changed
+
+- matrix 5.1.1: v2 `search/` products have the shape of `products/` results (5.0.0); v2 product categories in the
+  requested language; JSON and JSON_T9N attributes carry `value_json` and `value: null`; a fill of one product no
+  longer reads the whole channel; a product's categories keep their PIM assignment order.
+- Retention 0 means "keep everything" in atlas 2.1.1, suppliers 2.1.1, enrichment 2.5.1 and pricefighter 1.1.1;
+  atlas and suppliers used to delete every row for `--days 0`.
+- checkout 10.2.0: a refused payment entry at order time is a 409 (was a 500); turning a gift rule automatic is a
+  400, rules report `not_offerable_reason`, system checks `W003` and `W004`; an automatic gift rule no longer keeps
+  other discounts out of the cart.
+- munin 2.3.2 reads module versions from the installed distribution; nine integration apps (vault, baselinker,
+  getresponse, captcha, regon-api and the four Magento bridges) are listed in the module registry.
+- leads 0.5.0: a reversed date range in the funnel report and in history is a 400. accounts 6.1.1: the product
+  representation command without `--pim_shop_idx` fills every shop from its own PIM products.
+- The AI studio demo profile (`fixtures/common/profile_demo.json`) is brand-neutral: it describes "Example
+  Furnishings", a fictitious furniture maker. Same records, sections and rules; three fact ids follow the new text
+  (`vacuum_cycles` is now `test_cycles`, `gravity_range` is `load_rating`, `dock_delivery` is `delivery_time`). A
+  database seeded earlier keeps its old profile until it is seeded again.
+
+### Modules
+
+utils 2.4.4, email 4.4.0, notifications 0.3.0, matrix 5.1.1, pim 3.11.0, accounts 6.1.1, munin 2.3.2, lookup 0.4.2,
+siteintel 0.3.1, communicator 0.5.0, leads 0.5.0, todo 0.1.0 (new), stock-alerts 0.1.0 (new), checkout 10.2.0,
+atlas 2.1.1, suppliers 2.1.1, enrichment 2.5.1, pricefighter 1.1.1, contact-forms 4.2.0, contentdb 5.3.4,
+deliverypoints 2.2.1, sitemap 4.0.3, returns 4.0.1, reviews 3.0.1, vault 3.0.1, regon-api 3.0.1, captcha 2.0.1,
+baselinker 2.0.2, getresponse 3.0.1, accounts-export-to-magento-api 2.0.1, checkout-export-to-magento-api 2.1.1,
+checkout-import-from-magento-api 2.0.1, pim-export-to-magento-api 2.1.1; released earlier and new to the lock:
+access 1.1.1, agreements 3.2.0, faq 2.1.1, pricemanager 4.3.1, pim 3.7.0–3.10.0, enrichment 2.4.0–2.5.0,
+matrix 5.0.0–5.1.0, contentdb 5.3.2–5.3.3, lookup 0.4.1. Each module's CHANGELOG has the details.
+
+### Upgrade
+
+- `manage.py migrate` (new migrations in email, communicator, leads, todo, stock-alerts and others).
+- `manage.py fill-read-model` once on every environment after the upgrade (matrix 5.x stops new wrong rows of a
+  per-product fill but does not repair the ones 4.5.1 wrote), and deploy a storefront from `807a264` on together with
+  this release: an older one shows search results without prices and pictures.
+- Every language a storefront serves must be on the checkout channel's `languages` list; otherwise carts fall back to
+  the channel's default language.
+- `manage.py pim_fill_url_keys` (dry-run first, then `--apply`) fills the product `url_key`s that are missing.
+- Leave `CHECKOUT_TEST_GATEWAY` unset in production (system check `W003` warns when it is on outside test
+  environments).
+- To switch the alerts on: `django_stock_alerts` in `LOCAL_APPS` after `django_matrix`, `manage.py migrate`, a worker
+  on the queue `stock_alerts`, the beat entries `django_stock_alerts.check` (300 s) and `django_stock_alerts.retention`
+  (daily), `STOCK_ALERTS_PRODUCT_URL` and `STOCK_ALERTS_CANCEL_URL` per channel, `EMAIL_MEDIA_BASE_URL`, a storefront
+  token with the scope `stock_alerts.subscribe`, and `manage.py loaddata stock_alerts_agreement` with agreements.
+  A service that leaves the app out of `LOCAL_APPS` changes nothing.
+- A retention setting of 0 days now keeps everything in atlas, suppliers, enrichment and pricefighter: a deployment
+  that relied on 0 to empty a table needs another route.
+
 ## [4.3.0] - 2026-11-05
 
 Platform 4.3. Module versions: entirius-django-accounts 6.1.0 (from 6.0.1; 6.0.2 included). Admin CMS 3.5.0.
