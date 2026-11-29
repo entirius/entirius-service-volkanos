@@ -56,7 +56,9 @@ siteintel 0.3.1, communicator 0.5.0, leads 0.5.0, todo 0.1.0 (new), stock-alerts
 atlas 2.1.1, suppliers 2.1.1, enrichment 2.5.1, pricefighter 1.1.1, contact-forms 4.2.0, contentdb 5.3.4,
 deliverypoints 2.2.1, sitemap 4.0.3, returns 4.0.1, reviews 3.0.1, vault 3.0.1, regon-api 3.0.1, captcha 2.0.1,
 baselinker 2.0.2, getresponse 3.0.1, accounts-export-to-magento-api 2.0.1, checkout-export-to-magento-api 2.1.1,
-checkout-import-from-magento-api 2.0.1, pim-export-to-magento-api 2.1.1. Each module's CHANGELOG has the details.
+checkout-import-from-magento-api 2.0.1, pim-export-to-magento-api 2.1.1; released earlier and new to the lock:
+access 1.1.1, agreements 3.2.0, faq 2.1.1, pricemanager 4.3.1, pim 3.7.0–3.10.0, enrichment 2.4.0–2.5.0,
+matrix 5.0.0–5.1.0, contentdb 5.3.2–5.3.3, lookup 0.4.1. Each module's CHANGELOG has the details.
 
 ### Upgrade
 
