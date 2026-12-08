@@ -4,10 +4,10 @@
 # communicator, notifications and todo follow `branch = "develop"` because leads names them that way in its own
 # sources (two URLs for one package do not resolve); uv.lock still records the exact commit of each.
 [tool.uv.sources]
-entirius-django-leads = { git = "https://github.com/entirius/entirius-django-leads", rev = "4c016881bdfeb2ae83dba808c5b7d6be6818195f" }
-entirius-django-communicator = { git = "https://github.com/entirius/entirius-django-communicator", branch = "develop" }
-entirius-django-notifications = { git = "https://github.com/entirius/entirius-django-notifications", branch = "develop" }
-entirius-django-todo = { git = "https://github.com/entirius/entirius-django-todo", branch = "develop" }
+entirius-django-leads = { git = "https://github.com/entirius/entirius-django-leads", rev = "923d31c165d0c1b08abb8a1c63907543f5772b4f" }
+entirius-django-communicator = { git = "https://github.com/entirius/entirius-django-communicator", rev = "69467302c5beab188dde4cc6bf6abdcf788b3455" }
+entirius-django-notifications = { git = "https://github.com/entirius/entirius-django-notifications", rev = "6e182dbcd1fa3c6adceb2a468e1950a360fd2b44" }
+entirius-django-todo = { git = "https://github.com/entirius/entirius-django-todo", rev = "1731c6edc1b5c65ea44ab0e0afd2390860f307de" }
 entirius-django-stock-alerts = { git = "https://github.com/entirius/entirius-django-stock-alerts", rev = "97e92447c17e95d37bcb09c5a342de34c4f23fc4" }
 entirius-django-email = { git = "https://github.com/entirius/entirius-django-email", rev = "b351cb11eae7cc4be70fae8685962b8db73df8b9" }
 entirius-django-checkout = { git = "https://github.com/entirius/entirius-django-checkout", rev = "bc072533f861d484b62f8043d73326395a719813" }

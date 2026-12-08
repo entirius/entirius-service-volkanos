@@ -443,7 +443,7 @@ modules:
       entirius-django-agreements, entirius-django-communicator, entirius-django-regional, entirius-django-siteintel,
       entirius-django-utils
     ]
-    optional: [entirius-django-contact-forms, entirius-django-notifications]
+    optional: [entirius-django-contact-forms, entirius-django-notifications, entirius-django-todo]
     also_enable: []
     queues: [leads_default]
     settings: [
