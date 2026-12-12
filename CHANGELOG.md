@@ -4,13 +4,46 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [5.1.0] - 2026-12-12
+
+Platform 5.1.0. Module versions: entirius-django-pim 3.12.0, -matrix 5.2.0, -checkout 10.2.1, -communicator 0.6.0,
+-leads 0.6.0, -todo 0.2.0. What each one changes is in its own changelog.
+
+### Added
+
+- Product SEO end to end: `noindex` in PIM, and `canonical_url`, `og_image_url`, `noindex` and `ean` in the v2 products
+  of the storefront API (`include=seo` or `include=full`).
+- CRM: the contact mode of a company (phone, AI, personal), A/B variants of a rule, the prompt workbench, a daily quota
+  of drafts, escalation of a draft, closed days, call results and the team activity report.
+- `main/settings_example.py` names the beat entries of leads: `django_leads.draft_waiting` (new) and
+  `django_leads.anonymise_inactive`.
 
 ### Fixed
 
 - `make first-channel` creates the PIM system features (name, url_key, the SEO fields …), so the product form saves
   every field on a new installation. They were missing: PIM reads `migrate` as the moment to create them, and the first
   channel comes after it.
+- Saving a product on one channel no longer drops the overrides other channels hold on an inherited value (pim 3.12.0).
+- Mail leaves on Django 6.1 (communicator 0.6.0).
+
+### Upgrade
+
+1. Deploy the modules together: leads 0.6.0 needs communicator 0.6.0 and todo 0.2.0, matrix 5.2.0 needs pim 3.12.0.
+2. `manage.py migrate`. It also creates the missing PIM system features and reports a feature of another type
+   (system check, `entirius_config` area of pim). Leads migration `0023_draft_quota_wait` builds its index
+   concurrently on PostgreSQL: run it outside a wrapping transaction.
+3. **CRM automation stands still after the upgrade.** Every existing company becomes `personal`. Set the companies
+   automation should work to `ai`, in the CMS or with `POST companies/bulk-contact-mode/`. Keep Celery beat stopped from
+   the migration until then: a sequence that comes due while its company is not `ai` stops for good.
+4. Add the beat entry `django_leads.draft_waiting`, hourly at minute 1; without it a draft that met the daily quota
+   waits for good.
+5. **Retention of leads is quarterly and runs only after a delivered warning.** A service without
+   `entirius-django-notifications` sets `Channel.retention_batch` to `continuous`, or no contact is ever anonymised.
+6. Run `manage.py fill-read-model` once per channel: existing products get the SEO fields and `subname` only then.
+7. With `VISIBILITY_MECHANISM = 2`, add `canonical_url`, `og_image` and `noindex` to
+   `BLACKLISTED_FEATURES_IDX_VISIBILITY` unless the shop should show them in the v1 `attributes/`.
+8. Follow-up delays (`days_after_previous`) count open days now, and a phone task closed through the API needs a
+   `result`.
 
 ## [5.0.1] - 2026-11-29
 
