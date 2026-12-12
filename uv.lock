@@ -1983,15 +1983,14 @@ wheels = [
 
 [[package]]
 name = "entirius-py-pdf-generator"
-version = "2.0.0"
+version = "2.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pylatex" },
-    { name = "pypdf2" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3b/36/12c8277708a93c7c95675b6e085dbe6d3ba27f143aec4c23dd57bc64b682/entirius_py_pdf_generator-2.0.0.tar.gz", hash = "sha256:67c4d6c4a9011492685652c751600123c86d93e9cb923e6246ac315b5b179e10", size = 25977, upload-time = "2026-07-03T16:10:21.044Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/aa/73/b4378813ced472625fb504a117f54523d52095067aba3f84240141bfa1cb/entirius_py_pdf_generator-2.0.1.tar.gz", hash = "sha256:02b3d715c022f36d939863ddfe619794217c87a80b7ac4900989a83bc83a4488", size = 27619, upload-time = "2026-12-12T10:22:00.019Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3e/08/53c80c89081ed325f15c1b2c3c2d601e6716a307a127f74040a5b32c3b63/entirius_py_pdf_generator-2.0.0-py3-none-any.whl", hash = "sha256:180f453e745fc37c8636fe957446269edee1f54cab7109ac9b5bacd924498573", size = 13787, upload-time = "2026-07-03T16:10:20.114Z" },
+    { url = "https://files.pythonhosted.org/packages/39/40/be7245792fdd69d2af02ff20e1275d96cb70bfe0427859da91c2091e903f/entirius_py_pdf_generator-2.0.1-py3-none-any.whl", hash = "sha256:e3d0dafbc61dd59f57c1d90b426800d9a811fabd321f5daeaa83f29e5f275c58", size = 14565, upload-time = "2026-12-12T10:21:58.942Z" },
 ]
 
 [[package]]
@@ -3480,15 +3479,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/f3/91/9c6ee907786a473bf81c5f53cf703ba0957b23ab84c264080fb5a450416f/pyparsing-3.3.2.tar.gz", hash = "sha256:c777f4d763f140633dcb6d8a3eda953bf7a214dc4eff598413c070bcdc117cbc", size = 6851574, upload-time = "2026-01-21T03:57:59.36Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/10/bd/c038d7cc38edc1aa5bf91ab8068b63d4308c66c4c8bb3cbba7dfbc049f9c/pyparsing-3.3.2-py3-none-any.whl", hash = "sha256:850ba148bd908d7e2411587e247a1e4f0327839c40e2e5e6d05a007ecc69911d", size = 122781, upload-time = "2026-01-21T03:57:55.912Z" },
-]
-
-[[package]]
-name = "pypdf2"
-version = "3.0.1"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/9f/bb/18dc3062d37db6c491392007dfd1a7f524bb95886eb956569ac38a23a784/PyPDF2-3.0.1.tar.gz", hash = "sha256:a74408f69ba6271f71b9352ef4ed03dc53a31aa404d29b5d31f53bfecfee1440", size = 227419, upload-time = "2022-12-31T10:36:13.13Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/8e/5e/c86a5643653825d3c913719e788e41386bee415c2b87b4f955432f2de6b2/pypdf2-3.0.1-py3-none-any.whl", hash = "sha256:d16e4205cfee272fbdc0568b68d82be796540b1537508cef59388f839c191928", size = 232572, upload-time = "2022-12-31T10:36:10.327Z" },
 ]
 
 [[package]]
