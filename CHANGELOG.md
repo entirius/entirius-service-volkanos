@@ -25,6 +25,7 @@ Platform 5.1.0. Module versions: entirius-django-pim 3.12.0, -matrix 5.2.0, -che
   channel comes after it.
 - Saving a product on one channel no longer drops the overrides other channels hold on an inherited value (pim 3.12.0).
 - Mail leaves on Django 6.1 (communicator 0.6.0).
+- Security updates in the lock: soupsieve 4.1.4 and filelock 4.5.1.
 
 ### Upgrade
 
