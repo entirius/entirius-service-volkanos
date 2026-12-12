@@ -102,6 +102,8 @@ def _pim(cfg: dict) -> str:
     channel, created = channels.update_or_create(idx=cfg["idx"], defaults=defaults)
     channel.languages.set(_languages(cfg))
     channel.currencies.set(_currencies(cfg))
+    # `migrate` creates the features the product form relies on only once a channel exists.
+    call_command("pim_ensure_system_features", stdout=io.StringIO())
     return _state(created)
 
 

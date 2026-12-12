@@ -120,6 +120,12 @@ LOCAL_APPS: list[str] = []
 # CELERY_BEAT_SCHEDULE["stock-alerts-retention"] = {
 #     "task": "django_stock_alerts.retention", "schedule": crontab(hour=3, minute=30)
 # }
+# django_leads: drafts that met the daily quota go on at the first hour of the next working day; without it they wait
+# for good. The retention task runs daily and picks the channel's cadence (quarterly by default) itself.
+# CELERY_BEAT_SCHEDULE["leads-draft-waiting"] = {"task": "django_leads.draft_waiting", "schedule": crontab(minute=1)}
+# CELERY_BEAT_SCHEDULE["leads-anonymise-inactive"] = {
+#     "task": "django_leads.anonymise_inactive", "schedule": crontab(hour=4, minute=0)
+# }
 
 # django_stock_alerts: storefront links of the alert emails, per channel idx. A channel without a product link accepts
 # no back-in-stock requests (the public API answers 404 there).
