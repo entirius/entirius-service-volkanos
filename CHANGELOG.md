@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- `make first-channel` creates the PIM system features (name, url_key, the SEO fields …), so the product form saves
+  every field on a new installation. They were missing: PIM reads `migrate` as the moment to create them, and the first
+  channel comes after it.
+
 ## [5.0.1] - 2026-11-29
 
 Platform 5.0.1, a patch. Module versions: entirius-django-matrix 5.1.2, -accounts 6.1.2, -agreements 3.2.1,
