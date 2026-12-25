@@ -789,7 +789,7 @@ modules:
     frontend: []
 
   - dist: entirius-django-checkout-import-from-magento-api
-    name: Order Import from Magento
+    name: Order Status Import from Magento 2
     apps: [django_checkout_import_from_magento_api]
     domain: integrations
     category: magento
